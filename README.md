@@ -1,255 +1,141 @@
-<!-- ====================================================== -->
-<!--                  JAINAM SHAH — TEAM LEAD & BACKEND     -->
-<!-- ====================================================== -->
+<!-- Jainam Shah | Technical Lead | Python Backend Engineer -->
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0b5cff,100:38bdf8&height=160&section=header&text=🚀%20Jainam%20Shah&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=30&desc=Surat,%20India%20🇮🇳&descAlignY=70&descAlign=50"
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0b5cff,100:38bdf8&amp;height=160&amp;section=header&amp;text=Jainam%20Shah&amp;fontSize=42&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=32&amp;desc=Technical%20Lead%20%7C%20Python%20%26%20Backend%20Engineering&amp;descAlignY=70&amp;descAlign=50"
+    alt="Jainam Shah - Technical Lead and Python Backend Engineer"
   />
 </p>
 
----
-
-## ⚡ The Flashpoint: How I Became a Backend Lead
+<h3 align="center">Building reliable backends. Leading engineers. Shipping products.</h3>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=1500&pause=0&color=0b5cff&center=true&vCenter=true&width=780&lines=Every+lead+has+an+origin+story...;This+one+is+mine+%E2%9A%A1;I+wasn't+born+leading+teams...;I+was+built+by+APIs+%26+databases.;Laravel+%26+PHP+shaped+my+early+run.;FastAPI+%26+Python+supercharged+it.;Now+I+lead+teams+that+ship+%E2%9A%A1"
-    alt="Flash Typing Animation"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;duration=2500&amp;pause=900&amp;color=0B5CFF&amp;center=true&amp;vCenter=true&amp;width=820&amp;lines=Python+%7C+FastAPI+%7C+Flask;REST+APIs+%7C+SQL+%26+NoSQL+%7C+AWS;Technical+Leadership+%7C+System+Design;AI+Integrations+%7C+Advertising+Platforms"
+    alt="Typing animation showing backend engineering skills"
   />
 </p>
 
-<div align="center" style="max-width:780px; margin:auto; font-size:16px; line-height:1.6;">
-
-<b>My name is Jainam Shah, and I lead teams that ship.</b><br/>
-Years ago I got hands on <b>Laravel</b> and <b>FastAPI</b>.<br/>
-That didn’t just change my career — it defined it.<br/>
-I’ve been building scalable systems, REST APIs, and leading from the backend ever since.<br/><br/>
-
-From <b>PHP</b> to <b>Python</b>, from <b>MySQL</b> to <b>MongoDB</b>,<br/>
-I’ve shipped web apps, AI integrations, and backend systems that scale.<br/><br/>
-
-<b>10+ years</b> in the industry. Still building. Still leading. Still learning.⚡
-
-</div>
-
----
-
-<!-- Live Status + Social Row -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Team%20Lead%20%7C%20Building%20Backend-10B981?style=for-the-badge" alt="Live Status" />
-  <a href="https://jainam5hah.github.io" target="_blank" style="text-decoration: none">
-    <img src="https://img.shields.io/badge/Portfolio-jainam5hah.github.io-0F766E?style=for-the-badge" alt="Portfolio" />
-  </a>
+  <a href="https://jainam5hah.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0F766E?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/jainam5hah"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:jainam4me@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Chess-Srimca%20Champ-1E3A8A?style=for-the-badge" alt="Chess" />
-  <a href="mailto:jainam4me@gmail.com" target="_blank" style="text-decoration: none">
-    <img src="https://img.shields.io/badge/Email-jainam4me%40gmail.com-EA4335?style=for-the-badge" alt="Email" />
-  </a>
-   <a href="https://wa.me/919722525415" target="_blank" style="text-decoration: none">
-    <img src="https://img.shields.io/badge/WhatsApp-+91%2097225%2025415-25D366?style=for-the-badge" alt="WhatsApp" />
-  </a>
-  <a href="https://linkedin.com/in/jainam5hah" target="_blank" style="text-decoration: none">
-    <img src="https://img.shields.io/badge/LinkedIn-@jainam5hah-0A66C2?style=for-the-badge" alt="LinkedIn" />
-  </a>
-  <a href="https://x.com/jainam5hah" target="_blank" style="text-decoration: none">
-    <img src="https://img.shields.io/badge/X-@jainam5hah-000000?style=for-the-badge" alt="X" />
-  </a>
-  <a href="https://t.me/jainam5hah" target="_blank" style="text-decoration: none">
-    <img src="https://img.shields.io/badge/Telegram-@jainam5hah-26A5E4?style=for-the-badge" alt="Telegram" />
-  </a>
-  <a href="https://instagram.com/jainam5hah" target="_blank" style="text-decoration: none">
-    <img src="https://img.shields.io/badge/Instagram-@jainam5hah-E4405F?style=for-the-badge" alt="Instagram" />
-  </a>
-  <a href="https://facebook.com/jainam5hah" target="_blank" style="text-decoration: none">
-    <img src="https://img.shields.io/badge/Facebook-@jainam5hah-1877F2?style=for-the-badge" alt="Facebook" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jainam5hah&style=for-the-badge&color=0b5cff" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=jainam5hah&amp;style=flat-square&amp;color=0b5cff" alt="GitHub profile views" />
 </p>
 
 ---
 
-## 🕹️ Player Card
+## About Me
 
-> **Team Lead** and **Python & PHP Backend Developer** from **Surat, India**, with **10+ years** building scalable systems, REST APIs, and leading teams.
+I'm a Technical Lead and backend developer based in Surat, India, with **11+ years of software development experience**, including **6+ years with Python** and **8+ years in team leadership**.
 
-- 🎯 **Core Roles**
-  - **Team Lead** (mid-sized teams, delivery & client liaison)
-  - **Python Backend** (FastAPI, Flask)
-  - **PHP Backend** (Laravel, CodeIgniter)
-  - **REST APIs**, OAuth2, JWT, SQL/NoSQL
+I work hands-on with **Python, FastAPI, Flask, REST APIs, databases, and AWS**, while guiding a team of **6-7 engineers** through technical design, code reviews, task planning, and delivery. My background includes SaaS products, AI-powered advertising platforms, third-party API integrations, and business applications.
 
-- ⚙️ **What I Actually Do Daily**
-  - Design and ship **scalable backends** and **REST APIs**
-  - Integrate **AI models** (GenAI, Auto Ads, Fine Tuning, Video Generation)
-  - Work with **MySQL, MongoDB, Redis**, and **AWS**
-  - Collaborate with **UI/UX, front-end, QA**, and **PM** in Agile setups
-  - Document **features**, **tech specs**, and **infrastructure**; liaise with **clients**
+I focus on designing practical, secure, and maintainable backend solutions, balancing product deadlines with engineering quality. I enjoy solving complex integration problems, collaborating across teams, and mentoring engineers.
+
+## What I Work On
+
+- **Backend architecture and development:** Python (FastAPI, Flask), PHP (Laravel, CodeIgniter), and RESTful APIs.
+- **Data and performance:** MySQL, PostgreSQL, MongoDB, Redis, database design, and query optimization.
+- **Authentication and integrations:** OAuth2, JWT, payment integrations, and advertising platform APIs.
+- **Cloud and delivery:** AWS, Docker, Git, technical documentation, and production troubleshooting.
+- **AI-powered products:** Backend integrations for generative AI, ad creation, fine-tuning, and video generation.
+- **Technical leadership:** Hands-on engineering, code reviews, mentoring, estimation, and cross-functional collaboration.
 
 ---
 
-## 🎮 Loadout: Tech Stack (Backend Edition)
+## Tech Stack
 
-<div>
-
-### 🧩 Languages, Frameworks & Platforms
+### Backend and Languages
 
 <p>
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=ffffff" alt="Flask" />
-  <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-000000?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
-  <img src="https://img.shields.io/badge/CodeIgniter-000000?style=for-the-badge&logo=codeigniter&logoColor=EF4223" alt="CodeIgniter" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=ffffff" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-000000?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-000000?style=for-the-badge&logo=redis&logoColor=DC382D" alt="Redis" />
-  <img src="https://img.shields.io/badge/AWS-000000?style=for-the-badge&logo=amazonaws&logoColor=ffffff" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/Jira-000000?style=for-the-badge&logo=jira&logoColor=0052CC" alt="Jira" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS-000000?style=for-the-badge&logo=css&logoColor=ffffff" alt="CSS" />
+  <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&amp;logo=python&amp;logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&amp;logo=fastapi&amp;logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Flask-111827?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/PHP-111827?style=for-the-badge&amp;logo=php&amp;logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-111827?style=for-the-badge&amp;logo=laravel&amp;logoColor=FF2D20" alt="Laravel" />
+  <img src="https://img.shields.io/badge/CodeIgniter-111827?style=for-the-badge&amp;logo=codeigniter&amp;logoColor=EF4223" alt="CodeIgniter" />
 </p>
 
-### 🧱 APIs, Auth & Integrations
+### Databases, Cloud and Tools
 
 <p>
-  <img src="https://img.shields.io/badge/REST%20API-000000?style=for-the-badge" alt="REST API" />
-  <img src="https://img.shields.io/badge/OAuth2-000000?style=for-the-badge" alt="OAuth2" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=000000" alt="JWT" />
-  <img src="https://img.shields.io/badge/Stripe-000000?style=for-the-badge&logo=stripe&logoColor=008CDD" alt="Stripe" />
+  <img src="https://img.shields.io/badge/MySQL-111827?style=for-the-badge&amp;logo=mysql&amp;logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&amp;logo=postgresql&amp;logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&amp;logo=mongodb&amp;logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-111827?style=for-the-badge&amp;logo=redis&amp;logoColor=DC382D" alt="Redis" />
+  <img src="https://img.shields.io/badge/AWS-111827?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-111827?style=for-the-badge&amp;logo=docker&amp;logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&amp;logo=git&amp;logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Jira-111827?style=for-the-badge&amp;logo=jira&amp;logoColor=0052CC" alt="Jira" />
 </p>
 
----
-
-### 🤖 AI & Ads
+### APIs, Security and Integrations
 
 <p>
-  <img src="https://img.shields.io/badge/GenAI-000000?style=for-the-badge" alt="GenAI" />
-  <img src="https://img.shields.io/badge/Auto%20Ads-000000?style=for-the-badge" alt="Auto Ads" />
-  <img src="https://img.shields.io/badge/Fine%20Tuning-000000?style=for-the-badge" alt="Fine Tuning" />
-  <img src="https://img.shields.io/badge/Video%20Generation-000000?style=for-the-badge" alt="Video Gen" />
-  <img src="https://img.shields.io/badge/Google%20%7C%20Meta%20%7C%20LinkedIn%20Ads%20APIs-000000?style=for-the-badge" alt="Ads APIs" />
+  <img src="https://img.shields.io/badge/REST%20APIs-111827?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/OAuth2-111827?style=for-the-badge" alt="OAuth2" />
+  <img src="https://img.shields.io/badge/JWT-111827?style=for-the-badge&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Stripe-111827?style=for-the-badge&amp;logo=stripe&amp;logoColor=635BFF" alt="Stripe" />
+  <img src="https://img.shields.io/badge/Ads%20APIs-111827?style=for-the-badge" alt="Advertising APIs" />
+  <img src="https://img.shields.io/badge/GenAI%20Integrations-111827?style=for-the-badge" alt="Generative AI Integrations" />
 </p>
 
 ---
 
-### 🧑‍💼 Leadership & Collaboration
+## Professional Experience
 
-<p>
-  <img src="https://img.shields.io/badge/Team_Leadership-000000?style=for-the-badge" alt="Team Leadership" />
-  <img src="https://img.shields.io/badge/Project_Management-000000?style=for-the-badge" alt="Project Management" />
-  <img src="https://img.shields.io/badge/Agile_%26_Client_Liaison-000000?style=for-the-badge" alt="Agile" />
-</p>
+### Team Lead | [Omneky](https://www.omneky.com/) | June 2021 - Present
 
-</div>
+- Contribute to backend development for an AI-powered advertising platform using Python, FastAPI, REST APIs, databases, and AWS.
+- Work on advertising API integrations, AI model integrations, and backend services supporting product features.
+- Lead a team of engineers while remaining involved in technical design, implementation, code reviews, and troubleshooting.
+- Collaborate with product, UI/UX, frontend, QA, and AI teams to plan and deliver features.
 
----
+### Team Lead | BosLeo Technology Pvt. Ltd. | December 2015 - June 2021
 
-## 📂 Backend Arena
-
-I’m focused on **scalable backends and APIs**:
-
-- **RESTful APIs** with **OAuth2**, **JWT**, and clear contracts
-- **Python** backends with **FastAPI** and **Flask**; **PHP** with **Laravel** and **CodeIgniter**
-- **SQL & NoSQL**: **MySQL**, **MongoDB**, **Redis** for performance and scale
-- **AWS** for deployment and infrastructure
-- **AI integration**: GenAI, Auto Ads, Fine Tuning, Video Generation, LoRA
-- **Third-party APIs**: Stripe, Authorized.net, FullCalendar, Mailchimp; Google, Meta, LinkedIn, Twitter, Snapchat, TikTok, Reddit Ads APIs
-
-If your stack looks like:  
-**Python/PHP backend + REST APIs + MySQL/MongoDB + AWS + AI** → that’s my lane.
+- Built and maintained backend and full-stack applications using PHP, Python, SQL/NoSQL databases, and AWS.
+- Developed REST APIs, authentication flows, and third-party service integrations.
+- Coordinated feature delivery with developers, designers, QA, and clients.
 
 ---
 
-## 📱 Web & Full-Stack
+## Selected Projects
 
-On the web side:
-
-- **AngularJS** and **jQuery** for UI and integrations
-- End-to-end delivery with **designers**, **front-end**, **QA**, and **PM**
-- **Documentation**, **tech specs**, and **client communication**
-
----
-
-## 🏆 Key Projects
-
-| Project | Domain | Tech |
-|--------|--------|------|
-| **AI-based advertising platform** ([Omneky](https://www.omneky.com/)) | Ad Tech / AI | Python (FastAPI), MySQL, MongoDB, Redis, AWS, GenAI, Auto Ads, Fine Tuning, Video Gen |
-| **Veterinarian Application** ([Acurovet](https://www.acurovet.com/)) | Health / SaaS | PHP (Laravel), AngularJS, MySQL, AWS, REST APIs |
-| **Mother Child Health Care** | Health Care | Laravel, AngularJS, MySQL, AWS |
-| **Auditing & Inspection Solution** | Audit / Enterprise | Core PHP, jQuery, AngularJS, MySQL, AWS, REST APIs |
-| **Medical Supplement E‑commerce** | E-commerce / Medical | CodeIgniter, jQuery, MySQL, AWS |
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| [Omneky - AI Advertising Platform](https://www.omneky.com/) | AI-assisted ad creation and advertising platform integrations. | Python, FastAPI, MySQL, PostgreSQL, MongoDB, Redis, AWS, REST APIs, GenAI |
+| [Acurovet - Veterinary Management](https://www.acurovet.com/) | Cloud-based web and mobile workflows for pet records, appointments, visits, inventory, prescriptions, and access management. | PHP, Laravel, AngularJS, MySQL, AWS, REST APIs |
+| Mother and Child Healthcare | Healthcare workflows covering appointments, reports, visits, pharmacy, and access management. | PHP, Laravel, AngularJS, MySQL, AWS |
+| Auditing and Inspection Platform | Web and mobile applications supporting audit configuration, inspections, and reporting. | PHP, jQuery, AngularJS, MySQL, AWS, REST APIs |
+| Medical Supplement E-commerce | Customized online ordering system for medical supplement products. | PHP, CodeIgniter, jQuery, MySQL, AWS |
 
 ---
 
-## 📜 Education & Extras
+## Education, Publication and Recognition
 
-- **MCA** — Uka Tarsadia University (SRIMCA), 2014–2016, CGPA 8.56  
-- **BCA** — Veer Narmad South Gujarat University (C B Patel), 2011–2014, CGPA 7.15  
-- **Publication:** *Actively Hierarchical Load Balancing Algorithm in Cloud Computing* — NJSIT, June 2015  
-- **Awards:** Srimca Chess Championship winner, AssembleIT Event winner  
-- **Volunteering:** Mozilla Firefox Student Ambassador (FSA), 2015–2016  
-- **Interest:** ♟️ Chess — The original strategy game (before Jira). Still chasing that Srimca championship high.  
+- **Master of Computer Applications (MCA)** - Uka Tarsadia University, 2014-2016 (CGPA: 8.56).
+- **Bachelor of Computer Applications (BCA)** - Veer Narmad South Gujarat University, 2011-2014 (CGPA: 7.15).
+- **Publication:** *Actively Hierarchical Load Balancing Algorithm in Cloud Computing*, National Journal of System and Information Technology, June 2015.
+- **Awards:** SRIMCA Chess Championship winner and AssembleIT winner (2015).
+- **Volunteering:** Mozilla Firefox Student Ambassador, 2015-2016.
 
----
-
-## 🎭 Fun Zone: AFK Corner
-
-### 😂 Random Dev Joke
-
-<p align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=gradient" alt="Random Dev Joke" />
-</p>
-
-### 🧱 Pixel Avatar
-
-<p align="center">
-  <img src="https://api.dicebear.com/6.x/pixel-art/svg?seed=JainamShah" width="160" alt="Pixel Avatar" />
-</p>
+Outside engineering, I enjoy chess - another way to practice patience, strategy, and problem-solving.
 
 ---
 
-## 🧩 Mini Games (Quick Reset)
+## Connect
 
-Open in a new tab when builds get slow:
+I'm open to discussing technical leadership, Python backend engineering, APIs, scalable SaaS products, and interesting engineering challenges.
 
-- 🐍 **Snake Game** — https://playsnake.org/  
-- 🦖 **Chrome Dino Runner** — https://chromedino.com/  
-- ❌⭕ **Tic-Tac-Toe** — https://playtictactoe.org/  
-- 🔢 **2048 Puzzle** — https://play2048.co/  
-- ♟️ **Chess vs Computer** — https://www.chess.com/play/computer  
-
----
-
-## 🤝 Collab / Hire / Talk Backend & APIs
-
-If you’re:
-
-- Building **Python or PHP backends** that need to scale  
-- Designing **REST APIs** and **database architecture**  
-- Integrating **AI models** (GenAI, ads, fine tuning) into products  
-- Looking for a **Team Lead** or **senior backend engineer** who ships
-
-📩 **Ping me:**  
-[Email](mailto:jainam4me@gmail.com) • [LinkedIn](https://linkedin.com/in/jainam5hah) • [Portfolio](https://jainam5hah.github.io) • [WhatsApp](https://wa.me/919722525415) • [Telegram](https://t.me/jainam5hah) • [X](https://x.com/jainam5hah) • [Instagram](https://instagram.com/jainam5hah) • [Facebook](https://facebook.com/jainam5hah)
+[Portfolio](https://jainam5hah.github.io/) | [LinkedIn](https://linkedin.com/in/jainam5hah) | [Email](mailto:jainam4me@gmail.com) | [GitHub](https://github.com/jainam5hah)
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=100:0b5cff,0:38bdf8&height=120&section=footer&text=Thanks%20for%20dropping%20by%20%E2%9C%A8&fontSize=20&fontColor=ffffff"
-    alt="Footer Wave"
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=100:0b5cff,0:38bdf8&amp;height=120&amp;section=footer&amp;text=Thanks%20for%20visiting&amp;fontSize=20&amp;fontColor=ffffff"
+    alt="Thanks for visiting"
   />
 </p>
